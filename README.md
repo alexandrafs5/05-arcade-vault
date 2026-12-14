@@ -2,7 +2,7 @@
 
 Plataforma web para jugar juegos arcade clásicos en el navegador y competir por el puntaje más alto en tablas de clasificación reales.
 
-**Demo:** _(próximamente)_
+**Demo:** https://arcade-vault-omega-ten.vercel.app
 
 ## Qué tiene
 
